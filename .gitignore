@@ -1,0 +1,68 @@
+# 环境变量与密钥
+.env
+.env.*
+config.py
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+.venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+
+# 日志与测试
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Claude Code 本机权限（可能含密钥与本机路径）
+.claude/settings.local.json
+
+# 记忆数据
+.mem0/
+/tmp/qdrant/
+
+# 会话 / 身份运行时产物
+session_summaries/
+agent_identities/
+memory/agents/
+memory/swarm/session_summaries/
+**/session_summaries/
+**/agent_identities/
+
+# 向量库产物（用 import 脚本重建）
+knowledge/data/milvus_lite.db
+*.db
+*.db-*
