@@ -241,6 +241,10 @@ medix-agent-swarm/
 ├── setup.py                           # 安装脚本
 ├── requirements.txt                   # 依赖列表
 ├── MediX代码解读.md                   # 代码解读文档
+├── medix-r1-eval/                    # MediX-R1 训练与评测产出（详见其 README）
+│   ├── eval/                         # 上游 eval/ 改造版：裁判模型走 config.py API
+│   └── training_report/              # 2B DAPO 训练指标分析报告 + 配图
+│
 └── README.md                          # 本文档
 ```
 
@@ -705,6 +709,12 @@ ConsultAgent DiagAgent ResearchAgent
 │  存储：Mem0 API + 向量数据库       │
 └────────────────────────────────────┘
 ```
+
+## MediX-R1 训练与评测
+
+[`medix-r1-eval/`](medix-r1-eval/README.md) 收录本项目在 [mbzuai-oryx/MediX-R1](https://github.com/mbzuai-oryx/MediX-R1)
+上的训练实战产出：2B DAPO 训练的指标分析报告，以及把评测裁判模型从本地 vLLM 换成 `config.py` API 的改造版评测脚本。
+上游训练代码与模型权重不入库。
 
 ## 免责声明
 
